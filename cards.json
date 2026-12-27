@@ -1,0 +1,1297 @@
+{
+  "format_version": 1,
+  "cards": [
+    {
+      "id": "absence",
+      "file": "cards/Absence.krd"
+    },
+    {
+      "id": "flame",
+      "file": "cards/Flame.krd"
+    },
+    {
+      "id": "earth",
+      "file": "cards/Earth.krd"
+    },
+    {
+      "id": "water",
+      "file": "cards/Water.krd"
+    },
+    {
+      "id": "soul",
+      "file": "cards/Soul.krd"
+    },
+    {
+      "id": "lightning",
+      "file": "cards/Lightning.krd"
+    },
+    {
+      "id": "iron",
+      "file": "cards/Iron.krd"
+    },
+    {
+      "id": "stone",
+      "file": "cards/Stone.krd"
+    },
+    {
+      "id": "timber",
+      "file": "cards/Timber.krd"
+    },
+    {
+      "id": "leather",
+      "file": "cards/Leather.krd"
+    },
+    {
+      "id": "lich-bound-oracle",
+      "file": "cards/lich-bound-oracle.krd"
+    },
+    {
+      "id": "curse-of-fractured-tongues",
+      "file": "cards/curse-of-fractured-tongues.krd"
+    },
+    {
+      "id": "curse-of-wasting-bark",
+      "file": "cards/curse-of-wasting-bark.krd"
+    },
+    {
+      "id": "curse-of-halting-step",
+      "file": "cards/curse-of-halting-step.krd"
+    },
+    {
+      "id": "curse-of-blackened-hands",
+      "file": "cards/curse-of-blackened-hands.krd"
+    },
+    {
+      "id": "curse-of-clouded-vision",
+      "file": "cards/curse-of-clouded-vision.krd"
+    },
+    {
+      "id": "curse-of-the-haunted-vault",
+      "file": "cards/curse-of-the-haunted-vault.krd"
+    },
+    {
+      "id": "fulgurite-garden",
+      "file": "cards/fulgurite-garden.krd"
+    },
+    {
+      "id": "copper-badlands",
+      "file": "cards/copper-badlands.krd"
+    },
+    {
+      "id": "hollow-barrow",
+      "file": "cards/hollow-barrow.krd"
+    },
+    {
+      "id": "bone-orchard",
+      "file": "cards/bone-orchard.krd"
+    },
+    {
+      "id": "astral-loom",
+      "file": "cards/astral-loom.krd"
+    },
+    {
+      "id": "cinder-granary",
+      "file": "cards/cinder-granary.krd"
+    },
+    {
+      "id": "basalt-dam",
+      "file": "cards/basalt-dam.krd"
+    },
+    {
+      "id": "wildfire-highway",
+      "file": "cards/wildfire-highway.krd"
+    },
+    {
+      "id": "thunder-forge",
+      "file": "cards/thunder-forge.krd"
+    },
+    {
+      "id": "ember-wake",
+      "file": "cards/ember-wake.krd"
+    },
+    {
+      "id": "limestone-caverns",
+      "file": "cards/limestone-caverns.krd"
+    },
+    {
+      "id": "arc-lighthouse",
+      "file": "cards/arc-lighthouse.krd"
+    },
+    {
+      "file": "blessing-a-brass-reinforcement.krd",
+      "name": "Brass Reinforcement"
+    },
+    {
+      "file": "blessing-a-kiln-resonance.krd",
+      "name": "Kiln Resonance"
+    },
+    {
+      "file": "blessing-a-ledger-ward.krd",
+      "name": "Ledger Ward"
+    },
+    {
+      "file": "blessing-a-null-plate.krd",
+      "name": "Null Plate"
+    },
+    {
+      "file": "blessing-a-sovereign-seal.krd",
+      "name": "Sovereign Seal"
+    },
+    {
+      "file": "blessing-a-surveyors-grace.krd",
+      "name": "Surveyors Grace"
+    },
+    {
+      "file": "blessing-a-vault-sanctuary.krd",
+      "name": "Vault Sanctuary"
+    },
+    {
+      "file": "blessing-ae-anchor-seal.krd",
+      "name": "Anchor Seal"
+    },
+    {
+      "file": "blessing-ae-basalt-crown.krd",
+      "name": "Basalt Crown"
+    },
+    {
+      "file": "blessing-ae-basalt-plate.krd",
+      "name": "Basalt Plate"
+    },
+    {
+      "file": "blessing-ae-iron-moss.krd",
+      "name": "Iron Moss"
+    },
+    {
+      "file": "blessing-ae-pillar-guard.krd",
+      "name": "Pillar Guard"
+    },
+    {
+      "file": "blessing-ae-slate-ward.krd",
+      "name": "Slate Ward"
+    },
+    {
+      "file": "blessing-ae-vault-root.krd",
+      "name": "Vault Root"
+    },
+    {
+      "file": "blessing-af-audit-flame.krd",
+      "name": "Audit Flame"
+    },
+    {
+      "file": "blessing-af-brass-edge.krd",
+      "name": "Brass Edge"
+    },
+    {
+      "file": "blessing-af-foundry-plate.krd",
+      "name": "Foundry Plate"
+    },
+    {
+      "file": "blessing-af-kiln-crown.krd",
+      "name": "Kiln Crown"
+    },
+    {
+      "file": "blessing-af-kiln-vault.krd",
+      "name": "Kiln Vault"
+    },
+    {
+      "file": "blessing-af-rivet-spark.krd",
+      "name": "Rivet Spark"
+    },
+    {
+      "file": "blessing-af-slag-seal.krd",
+      "name": "Slag Seal"
+    },
+    {
+      "file": "blessing-al-arc-plate.krd",
+      "name": "Arc Plate"
+    },
+    {
+      "file": "blessing-al-conduit-grid.krd",
+      "name": "Conduit Grid"
+    },
+    {
+      "file": "blessing-al-pulse-charter.krd",
+      "name": "Pulse Charter"
+    },
+    {
+      "file": "blessing-al-relay-coil.krd",
+      "name": "Relay Coil"
+    },
+    {
+      "file": "blessing-al-relay-crown.krd",
+      "name": "Relay Crown"
+    },
+    {
+      "file": "blessing-al-static-ledger.krd",
+      "name": "Static Ledger"
+    },
+    {
+      "file": "blessing-al-wire-guard.krd",
+      "name": "Wire Guard"
+    },
+    {
+      "file": "blessing-as-crypt-crown.krd",
+      "name": "Crypt Crown"
+    },
+    {
+      "file": "blessing-as-crypt-vault.krd",
+      "name": "Crypt Vault"
+    },
+    {
+      "file": "blessing-as-debt-lantern.krd",
+      "name": "Debt Lantern"
+    },
+    {
+      "file": "blessing-as-null-shroud.krd",
+      "name": "Null Shroud"
+    },
+    {
+      "file": "blessing-as-pale-ledger.krd",
+      "name": "Pale Ledger"
+    },
+    {
+      "file": "blessing-as-tithe-coil.krd",
+      "name": "Tithe Coil"
+    },
+    {
+      "file": "blessing-as-vellum-ward.krd",
+      "name": "Vellum Ward"
+    },
+    {
+      "file": "blessing-aw-brine-seal.krd",
+      "name": "Brine Seal"
+    },
+    {
+      "file": "blessing-aw-cipher-step.krd",
+      "name": "Cipher Step"
+    },
+    {
+      "file": "blessing-aw-frost-ledger.krd",
+      "name": "Frost Ledger"
+    },
+    {
+      "file": "blessing-aw-glass-diadem.krd",
+      "name": "Glass Diadem"
+    },
+    {
+      "file": "blessing-aw-glass-ward.krd",
+      "name": "Glass Ward"
+    },
+    {
+      "file": "blessing-aw-lens-grace.krd",
+      "name": "Lens Grace"
+    },
+    {
+      "file": "blessing-aw-mirror-vault.krd",
+      "name": "Mirror Vault"
+    },
+    {
+      "file": "blessing-e-amber-ward.krd",
+      "name": "Amber Ward"
+    },
+    {
+      "file": "blessing-e-bastion-bark.krd",
+      "name": "Bastion Bark"
+    },
+    {
+      "file": "blessing-e-fertile-loam.krd",
+      "name": "Fertile Loam"
+    },
+    {
+      "file": "blessing-e-grove-mantle.krd",
+      "name": "Grove Mantle"
+    },
+    {
+      "file": "blessing-e-ironwood-root.krd",
+      "name": "Ironwood Root"
+    },
+    {
+      "file": "blessing-e-moss-cloak.krd",
+      "name": "Moss Cloak"
+    },
+    {
+      "file": "blessing-e-stone-oath.krd",
+      "name": "Stone Oath"
+    },
+    {
+      "file": "blessing-ef-anvil-heart.krd",
+      "name": "Anvil Heart"
+    },
+    {
+      "file": "blessing-ef-ember-oak.krd",
+      "name": "Ember Oak"
+    },
+    {
+      "file": "blessing-ef-hearth-fury.krd",
+      "name": "Hearth Fury"
+    },
+    {
+      "file": "blessing-ef-kragor-crown.krd",
+      "name": "Kragor Crown"
+    },
+    {
+      "file": "blessing-ef-kragor-hide.krd",
+      "name": "Kragor Hide"
+    },
+    {
+      "file": "blessing-ef-magma-vein.krd",
+      "name": "Magma Vein"
+    },
+    {
+      "file": "blessing-ef-slag-thorn.krd",
+      "name": "Slag Thorn"
+    },
+    {
+      "file": "blessing-el-bastion-crown.krd",
+      "name": "Bastion Crown"
+    },
+    {
+      "file": "blessing-el-bastion-plate.krd",
+      "name": "Bastion Plate"
+    },
+    {
+      "file": "blessing-el-iron-spark.krd",
+      "name": "Iron Spark"
+    },
+    {
+      "file": "blessing-el-rally-crest.krd",
+      "name": "Rally Crest"
+    },
+    {
+      "file": "blessing-el-spire-conduit.krd",
+      "name": "Spire Conduit"
+    },
+    {
+      "file": "blessing-el-storm-bark.krd",
+      "name": "Storm Bark"
+    },
+    {
+      "file": "blessing-el-thunder-root.krd",
+      "name": "Thunder Root"
+    },
+    {
+      "file": "blessing-es-briar-urn.krd",
+      "name": "Briar Urn"
+    },
+    {
+      "file": "blessing-es-hollow-charm.krd",
+      "name": "Hollow Charm"
+    },
+    {
+      "file": "blessing-es-loam-vigor.krd",
+      "name": "Loam Vigor"
+    },
+    {
+      "file": "blessing-es-oakhaven-diadem.krd",
+      "name": "Oakhaven Diadem"
+    },
+    {
+      "file": "blessing-es-oakhaven-moss.krd",
+      "name": "Oakhaven Moss"
+    },
+    {
+      "file": "blessing-es-root-cairn.krd",
+      "name": "Root Cairn"
+    },
+    {
+      "file": "blessing-es-spore-guard.krd",
+      "name": "Spore Guard"
+    },
+    {
+      "file": "blessing-f-ash-crown.krd",
+      "name": "Ash Crown"
+    },
+    {
+      "file": "blessing-f-cinder-edge.krd",
+      "name": "Cinder Edge"
+    },
+    {
+      "file": "blessing-f-ember-mantle.krd",
+      "name": "Ember Mantle"
+    },
+    {
+      "file": "blessing-f-furnace-heart.krd",
+      "name": "Furnace Heart"
+    },
+    {
+      "file": "blessing-f-hearth-forge.krd",
+      "name": "Hearth Forge"
+    },
+    {
+      "file": "blessing-f-pyre-banner.krd",
+      "name": "Pyre Banner"
+    },
+    {
+      "file": "blessing-f-slag-armor.krd",
+      "name": "Slag Armor"
+    },
+    {
+      "file": "blessing-l-arc-battery.krd",
+      "name": "Arc Battery"
+    },
+    {
+      "file": "blessing-l-flash-beacon.krd",
+      "name": "Flash Beacon"
+    },
+    {
+      "file": "blessing-l-livewire-cloak.krd",
+      "name": "Livewire Cloak"
+    },
+    {
+      "file": "blessing-l-spark-stride.krd",
+      "name": "Spark Stride"
+    },
+    {
+      "file": "blessing-l-storm-eyes.krd",
+      "name": "Storm Eyes"
+    },
+    {
+      "file": "blessing-l-surge-coil.krd",
+      "name": "Surge Coil"
+    },
+    {
+      "file": "blessing-l-tempest-regalia.krd",
+      "name": "Tempest Regalia"
+    },
+    {
+      "file": "blessing-lf-arc-blade.krd",
+      "name": "Arc Blade"
+    },
+    {
+      "file": "blessing-lf-coil-forge.krd",
+      "name": "Coil Forge"
+    },
+    {
+      "file": "blessing-lf-flash-fury.krd",
+      "name": "Flash Fury"
+    },
+    {
+      "file": "blessing-lf-overcharge-cloak.krd",
+      "name": "Overcharge Cloak"
+    },
+    {
+      "file": "blessing-lf-thunder-kiln.krd",
+      "name": "Thunder Kiln"
+    },
+    {
+      "file": "blessing-lf-voltaic-crown.krd",
+      "name": "Voltaic Crown"
+    },
+    {
+      "file": "blessing-lf-voltaic-edge.krd",
+      "name": "Voltaic Edge"
+    },
+    {
+      "file": "blessing-ls-aether-diadem.krd",
+      "name": "Aether Diadem"
+    },
+    {
+      "file": "blessing-ls-arc-tether.krd",
+      "name": "Arc Tether"
+    },
+    {
+      "file": "blessing-ls-soul-capacitor.krd",
+      "name": "Soul Capacitor"
+    },
+    {
+      "file": "blessing-ls-storm-vigil.krd",
+      "name": "Storm Vigil"
+    },
+    {
+      "file": "blessing-ls-volt-marrow.krd",
+      "name": "Volt Marrow"
+    },
+    {
+      "file": "blessing-ls-weft-cloak.krd",
+      "name": "Weft Cloak"
+    },
+    {
+      "file": "blessing-ls-weft-halo.krd",
+      "name": "Weft Halo"
+    },
+    {
+      "file": "blessing-s-blood-pledge.krd",
+      "name": "Blood Pledge"
+    },
+    {
+      "file": "blessing-s-bone-sanctum.krd",
+      "name": "Bone Sanctum"
+    },
+    {
+      "file": "blessing-s-grave-lamp.krd",
+      "name": "Grave Lamp"
+    },
+    {
+      "file": "blessing-s-pale-shroud.krd",
+      "name": "Pale Shroud"
+    },
+    {
+      "file": "blessing-s-reaper-crown.krd",
+      "name": "Reaper Crown"
+    },
+    {
+      "file": "blessing-s-soul-lantern.krd",
+      "name": "Soul Lantern"
+    },
+    {
+      "file": "blessing-s-veil-blessing.krd",
+      "name": "Veil Blessing"
+    },
+    {
+      "file": "blessing-sf-ash-shroud.krd",
+      "name": "Ash Shroud"
+    },
+    {
+      "file": "blessing-sf-blood-furnace.krd",
+      "name": "Blood Furnace"
+    },
+    {
+      "file": "blessing-sf-char-brand.krd",
+      "name": "Char Brand"
+    },
+    {
+      "file": "blessing-sf-cinder-pyre.krd",
+      "name": "Cinder Pyre"
+    },
+    {
+      "file": "blessing-sf-vex-diadem.krd",
+      "name": "Vex Diadem"
+    },
+    {
+      "file": "blessing-sf-vex-ember.krd",
+      "name": "Vex Ember"
+    },
+    {
+      "file": "blessing-sf-vex-oath.krd",
+      "name": "Vex Oath"
+    },
+    {
+      "file": "blessing-w-current-flow.krd",
+      "name": "Current Flow"
+    },
+    {
+      "file": "blessing-w-kelp-anchor.krd",
+      "name": "Kelp Anchor"
+    },
+    {
+      "file": "blessing-w-mirror-shroud.krd",
+      "name": "Mirror Shroud"
+    },
+    {
+      "file": "blessing-w-rime-guard.krd",
+      "name": "Rime Guard"
+    },
+    {
+      "file": "blessing-w-spring-well.krd",
+      "name": "Spring Well"
+    },
+    {
+      "file": "blessing-w-tidal-grace.krd",
+      "name": "Tidal Grace"
+    },
+    {
+      "file": "blessing-w-tide-crown.krd",
+      "name": "Tide Crown"
+    },
+    {
+      "file": "blessing-we-canopy-well.krd",
+      "name": "Canopy Well"
+    },
+    {
+      "file": "blessing-we-delta-grace.krd",
+      "name": "Delta Grace"
+    },
+    {
+      "file": "blessing-we-dew-ward.krd",
+      "name": "Dew Ward"
+    },
+    {
+      "file": "blessing-we-lotus-weave.krd",
+      "name": "Lotus Weave"
+    },
+    {
+      "file": "blessing-we-river-bark.krd",
+      "name": "River Bark"
+    },
+    {
+      "file": "blessing-we-verath-bloom.krd",
+      "name": "Verath Bloom"
+    },
+    {
+      "file": "blessing-we-verath-crown.krd",
+      "name": "Verath Crown"
+    },
+    {
+      "file": "blessing-wf-boiling-focus.krd",
+      "name": "Boiling Focus"
+    },
+    {
+      "file": "blessing-wf-brine-spark.krd",
+      "name": "Brine Spark"
+    },
+    {
+      "file": "blessing-wf-caldera-boon.krd",
+      "name": "Caldera Boon"
+    },
+    {
+      "file": "blessing-wf-caldera-crest.krd",
+      "name": "Caldera Crest"
+    },
+    {
+      "file": "blessing-wf-geyser-mantle.krd",
+      "name": "Geyser Mantle"
+    },
+    {
+      "file": "blessing-wf-scald-edge.krd",
+      "name": "Scald Edge"
+    },
+    {
+      "file": "blessing-wf-steam-vent.krd",
+      "name": "Steam Vent"
+    },
+    {
+      "file": "blessing-wl-arc-spring.krd",
+      "name": "Arc Spring"
+    },
+    {
+      "file": "blessing-wl-monsoon-ward.krd",
+      "name": "Monsoon Ward"
+    },
+    {
+      "file": "blessing-wl-ripple-sight.krd",
+      "name": "Ripple Sight"
+    },
+    {
+      "file": "blessing-wl-squall-cloak.krd",
+      "name": "Squall Cloak"
+    },
+    {
+      "file": "blessing-wl-storm-shoal.krd",
+      "name": "Storm Shoal"
+    },
+    {
+      "file": "blessing-wl-tidecoil-crest.krd",
+      "name": "Tidecoil Crest"
+    },
+    {
+      "file": "blessing-wl-tidecoil-step.krd",
+      "name": "Tidecoil Step"
+    },
+    {
+      "file": "blessing-ws-bog-lantern.krd",
+      "name": "Bog Lantern"
+    },
+    {
+      "file": "blessing-ws-drowned-grace.krd",
+      "name": "Drowned Grace"
+    },
+    {
+      "file": "blessing-ws-mirell-crown.krd",
+      "name": "Mirell Crown"
+    },
+    {
+      "file": "blessing-ws-mirell-veil.krd",
+      "name": "Mirell Veil"
+    },
+    {
+      "file": "blessing-ws-mist-siphon.krd",
+      "name": "Mist Siphon"
+    },
+    {
+      "file": "blessing-ws-sunken-well.krd",
+      "name": "Sunken Well"
+    },
+    {
+      "file": "blessing-ws-trench-ward.krd",
+      "name": "Trench Ward"
+    },
+    {
+      "file": "curse-a-audit-hex.krd",
+      "name": "Audit Hex"
+    },
+    {
+      "file": "curse-a-ledger-lock.krd",
+      "name": "Ledger Lock"
+    },
+    {
+      "file": "curse-a-null-shackle.krd",
+      "name": "Null Shackle"
+    },
+    {
+      "file": "curse-a-rusted-gear.krd",
+      "name": "Rusted Gear"
+    },
+    {
+      "file": "curse-a-taxed-plot.krd",
+      "name": "Taxed Plot"
+    },
+    {
+      "file": "curse-a-vault-entropy.krd",
+      "name": "Vault Entropy"
+    },
+    {
+      "file": "curse-a-void-gag.krd",
+      "name": "Void Gag"
+    },
+    {
+      "file": "curse-ae-anchor-rust.krd",
+      "name": "Anchor Rust"
+    },
+    {
+      "file": "curse-ae-basalt-bind.krd",
+      "name": "Basalt Bind"
+    },
+    {
+      "file": "curse-ae-basalt-entropy.krd",
+      "name": "Basalt Entropy"
+    },
+    {
+      "file": "curse-ae-iron-rot.krd",
+      "name": "Iron Rot"
+    },
+    {
+      "file": "curse-ae-pillar-tax.krd",
+      "name": "Pillar Tax"
+    },
+    {
+      "file": "curse-ae-slate-lock.krd",
+      "name": "Slate Lock"
+    },
+    {
+      "file": "curse-ae-vault-weight.krd",
+      "name": "Vault Weight"
+    },
+    {
+      "file": "curse-af-brass-burn.krd",
+      "name": "Brass Burn"
+    },
+    {
+      "file": "curse-af-foundry-tax.krd",
+      "name": "Foundry Tax"
+    },
+    {
+      "file": "curse-af-kiln-entropy.krd",
+      "name": "Kiln Entropy"
+    },
+    {
+      "file": "curse-af-kiln-lock.krd",
+      "name": "Kiln Lock"
+    },
+    {
+      "file": "curse-af-null-ember.krd",
+      "name": "Null Ember"
+    },
+    {
+      "file": "curse-af-rivet-rust.krd",
+      "name": "Rivet Rust"
+    },
+    {
+      "file": "curse-af-slag-audit-hex.krd",
+      "name": "Slag Audit Hex"
+    },
+    {
+      "file": "curse-al-arc-gag.krd",
+      "name": "Arc Gag"
+    },
+    {
+      "file": "curse-al-grid-lock.krd",
+      "name": "Grid Lock"
+    },
+    {
+      "file": "curse-al-pulse-lock.krd",
+      "name": "Pulse Lock"
+    },
+    {
+      "file": "curse-al-relay-entropy.krd",
+      "name": "Relay Entropy"
+    },
+    {
+      "file": "curse-al-relay-jam.krd",
+      "name": "Relay Jam"
+    },
+    {
+      "file": "curse-al-static-tax.krd",
+      "name": "Static Tax"
+    },
+    {
+      "file": "curse-al-wire-snap.krd",
+      "name": "Wire Snap"
+    },
+    {
+      "file": "curse-as-crypt-entropy.krd",
+      "name": "Crypt Entropy"
+    },
+    {
+      "file": "curse-as-crypt-lock.krd",
+      "name": "Crypt Lock"
+    },
+    {
+      "file": "curse-as-debt-shackle.krd",
+      "name": "Debt Shackle"
+    },
+    {
+      "file": "curse-as-null-dread.krd",
+      "name": "Null Dread"
+    },
+    {
+      "file": "curse-as-pale-audit.krd",
+      "name": "Pale Audit"
+    },
+    {
+      "file": "curse-as-tithe-hex.krd",
+      "name": "Tithe Hex"
+    },
+    {
+      "file": "curse-as-vellum-rot.krd",
+      "name": "Vellum Rot"
+    },
+    {
+      "file": "curse-aw-audit-chill.krd",
+      "name": "Audit Chill"
+    },
+    {
+      "file": "curse-aw-cipher-gag.krd",
+      "name": "Cipher Gag"
+    },
+    {
+      "file": "curse-aw-frozen-vault.krd",
+      "name": "Frozen Vault"
+    },
+    {
+      "file": "curse-aw-glass-entropy.krd",
+      "name": "Glass Entropy"
+    },
+    {
+      "file": "curse-aw-glass-lock.krd",
+      "name": "Glass Lock"
+    },
+    {
+      "file": "curse-aw-lens-crack.krd",
+      "name": "Lens Crack"
+    },
+    {
+      "file": "curse-aw-null-frost.krd",
+      "name": "Null Frost"
+    },
+    {
+      "file": "curse-e-blighted-soil.krd",
+      "name": "Blighted Soil"
+    },
+    {
+      "file": "curse-e-briar-knot.krd",
+      "name": "Briar Knot"
+    },
+    {
+      "file": "curse-e-cracked-stone.krd",
+      "name": "Cracked Stone"
+    },
+    {
+      "file": "curse-e-moss-rot.krd",
+      "name": "Moss Rot"
+    },
+    {
+      "file": "curse-e-petrify-curse.krd",
+      "name": "Petrify Curse"
+    },
+    {
+      "file": "curse-e-tangle-root.krd",
+      "name": "Tangle Root"
+    },
+    {
+      "file": "curse-e-weight-of-clay.krd",
+      "name": "Weight Of Clay"
+    },
+    {
+      "file": "curse-ef-ash-mire.krd",
+      "name": "Ash Mire"
+    },
+    {
+      "file": "curse-ef-crag-fever.krd",
+      "name": "Crag Fever"
+    },
+    {
+      "file": "curse-ef-ember-rot.krd",
+      "name": "Ember Rot"
+    },
+    {
+      "file": "curse-ef-furnace-weight.krd",
+      "name": "Furnace Weight"
+    },
+    {
+      "file": "curse-ef-kragor-blight.krd",
+      "name": "Kragor Blight"
+    },
+    {
+      "file": "curse-ef-kragor-doom.krd",
+      "name": "Kragor Doom"
+    },
+    {
+      "file": "curse-ef-slag-crack.krd",
+      "name": "Slag Crack"
+    },
+    {
+      "file": "curse-el-bastion-bind.krd",
+      "name": "Bastion Bind"
+    },
+    {
+      "file": "curse-el-bastion-ruin.krd",
+      "name": "Bastion Ruin"
+    },
+    {
+      "file": "curse-el-clay-fuse.krd",
+      "name": "Clay Fuse"
+    },
+    {
+      "file": "curse-el-cracked-spire.krd",
+      "name": "Cracked Spire"
+    },
+    {
+      "file": "curse-el-grounded-coil.krd",
+      "name": "Grounded Coil"
+    },
+    {
+      "file": "curse-el-lead-spark.krd",
+      "name": "Lead Spark"
+    },
+    {
+      "file": "curse-el-thunder-weight.krd",
+      "name": "Thunder Weight"
+    },
+    {
+      "file": "curse-es-grave-moss.krd",
+      "name": "Grave Moss"
+    },
+    {
+      "file": "curse-es-loam-dread.krd",
+      "name": "Loam Dread"
+    },
+    {
+      "file": "curse-es-oakhaven-blight.krd",
+      "name": "Oakhaven Blight"
+    },
+    {
+      "file": "curse-es-oakhaven-ruin.krd",
+      "name": "Oakhaven Ruin"
+    },
+    {
+      "file": "curse-es-rotten-root.krd",
+      "name": "Rotten Root"
+    },
+    {
+      "file": "curse-es-spore-choke.krd",
+      "name": "Spore Choke"
+    },
+    {
+      "file": "curse-es-wither-urn.krd",
+      "name": "Wither Urn"
+    },
+    {
+      "file": "curse-f-brittle-edge.krd",
+      "name": "Brittle Edge"
+    },
+    {
+      "file": "curse-f-cinder-rust.krd",
+      "name": "Cinder Rust"
+    },
+    {
+      "file": "curse-f-fever-burn.krd",
+      "name": "Fever Burn"
+    },
+    {
+      "file": "curse-f-inferno-shackle.krd",
+      "name": "Inferno Shackle"
+    },
+    {
+      "file": "curse-f-melting-core.krd",
+      "name": "Melting Core"
+    },
+    {
+      "file": "curse-f-scorched-earth.krd",
+      "name": "Scorched Earth"
+    },
+    {
+      "file": "curse-f-slag-brand.krd",
+      "name": "Slag Brand"
+    },
+    {
+      "file": "curse-l-fulmination-bind.krd",
+      "name": "Fulmination Bind"
+    },
+    {
+      "file": "curse-l-jolt-curse.krd",
+      "name": "Jolt Curse"
+    },
+    {
+      "file": "curse-l-numbing-arc.krd",
+      "name": "Numbing Arc"
+    },
+    {
+      "file": "curse-l-overload-hex.krd",
+      "name": "Overload Hex"
+    },
+    {
+      "file": "curse-l-short-circuit.krd",
+      "name": "Short Circuit"
+    },
+    {
+      "file": "curse-l-static-bind.krd",
+      "name": "Static Bind"
+    },
+    {
+      "file": "curse-l-storm-drain.krd",
+      "name": "Storm Drain"
+    },
+    {
+      "file": "curse-lf-arc-scorch.krd",
+      "name": "Arc Scorch"
+    },
+    {
+      "file": "curse-lf-coil-melt.krd",
+      "name": "Coil Melt"
+    },
+    {
+      "file": "curse-lf-flash-scorch.krd",
+      "name": "Flash Scorch"
+    },
+    {
+      "file": "curse-lf-static-burn.krd",
+      "name": "Static Burn"
+    },
+    {
+      "file": "curse-lf-surge-crack.krd",
+      "name": "Surge Crack"
+    },
+    {
+      "file": "curse-lf-voltaic-doom.krd",
+      "name": "Voltaic Doom"
+    },
+    {
+      "file": "curse-lf-voltaic-rust.krd",
+      "name": "Voltaic Rust"
+    },
+    {
+      "file": "curse-ls-arc-dread.krd",
+      "name": "Arc Dread"
+    },
+    {
+      "file": "curse-ls-dead-circuit.krd",
+      "name": "Dead Circuit"
+    },
+    {
+      "file": "curse-ls-shock-shroud.krd",
+      "name": "Shock Shroud"
+    },
+    {
+      "file": "curse-ls-volt-rot.krd",
+      "name": "Volt Rot"
+    },
+    {
+      "file": "curse-ls-weft-bind.krd",
+      "name": "Weft Bind"
+    },
+    {
+      "file": "curse-ls-weft-collapse.krd",
+      "name": "Weft Collapse"
+    },
+    {
+      "file": "curse-ls-weft-snare.krd",
+      "name": "Weft Snare"
+    },
+    {
+      "file": "curse-s-grave-chill.krd",
+      "name": "Grave Chill"
+    },
+    {
+      "file": "curse-s-hollow-dread.krd",
+      "name": "Hollow Dread"
+    },
+    {
+      "file": "curse-s-leech-sigil.krd",
+      "name": "Leech Sigil"
+    },
+    {
+      "file": "curse-s-marrow-blight.krd",
+      "name": "Marrow Blight"
+    },
+    {
+      "file": "curse-s-shroud-gag.krd",
+      "name": "Shroud Gag"
+    },
+    {
+      "file": "curse-s-tainted-ground.krd",
+      "name": "Tainted Ground"
+    },
+    {
+      "file": "curse-s-withered-charm.krd",
+      "name": "Withered Charm"
+    },
+    {
+      "file": "curse-sf-ash-agony.krd",
+      "name": "Ash Agony"
+    },
+    {
+      "file": "curse-sf-blood-slag.krd",
+      "name": "Blood Slag"
+    },
+    {
+      "file": "curse-sf-char-rot.krd",
+      "name": "Char Rot"
+    },
+    {
+      "file": "curse-sf-pyre-taint.krd",
+      "name": "Pyre Taint"
+    },
+    {
+      "file": "curse-sf-vex-blight.krd",
+      "name": "Vex Blight"
+    },
+    {
+      "file": "curse-sf-vex-brand.krd",
+      "name": "Vex Brand"
+    },
+    {
+      "file": "curse-sf-vex-doom.krd",
+      "name": "Vex Doom"
+    },
+    {
+      "file": "curse-w-abyssal-chill.krd",
+      "name": "Abyssal Chill"
+    },
+    {
+      "file": "curse-w-brine-drag.krd",
+      "name": "Brine Drag"
+    },
+    {
+      "file": "curse-w-flooded-claim.krd",
+      "name": "Flooded Claim"
+    },
+    {
+      "file": "curse-w-frost-bite.krd",
+      "name": "Frost Bite"
+    },
+    {
+      "file": "curse-w-frozen-hinge.krd",
+      "name": "Frozen Hinge"
+    },
+    {
+      "file": "curse-w-salt-fog.krd",
+      "name": "Salt Fog"
+    },
+    {
+      "file": "curse-w-undertow-hex.krd",
+      "name": "Undertow Hex"
+    },
+    {
+      "file": "curse-we-canopy-tax.krd",
+      "name": "Canopy Tax"
+    },
+    {
+      "file": "curse-we-choked-delta.krd",
+      "name": "Choked Delta"
+    },
+    {
+      "file": "curse-we-flood-rot.krd",
+      "name": "Flood Rot"
+    },
+    {
+      "file": "curse-we-kelp-bind.krd",
+      "name": "Kelp Bind"
+    },
+    {
+      "file": "curse-we-silt-drag.krd",
+      "name": "Silt Drag"
+    },
+    {
+      "file": "curse-we-verath-blight.krd",
+      "name": "Verath Blight"
+    },
+    {
+      "file": "curse-we-verath-tangle.krd",
+      "name": "Verath Tangle"
+    },
+    {
+      "file": "curse-wf-boil-rust.krd",
+      "name": "Boil Rust"
+    },
+    {
+      "file": "curse-wf-brine-slag.krd",
+      "name": "Brine Slag"
+    },
+    {
+      "file": "curse-wf-caldera-blight.krd",
+      "name": "Caldera Blight"
+    },
+    {
+      "file": "curse-wf-caldera-scourge.krd",
+      "name": "Caldera Scourge"
+    },
+    {
+      "file": "curse-wf-geyser-burn.krd",
+      "name": "Geyser Burn"
+    },
+    {
+      "file": "curse-wf-scald-drag.krd",
+      "name": "Scald Drag"
+    },
+    {
+      "file": "curse-wf-steam-vent-hex.krd",
+      "name": "Steam Vent Hex"
+    },
+    {
+      "file": "curse-wl-frost-jolt.krd",
+      "name": "Frost Jolt"
+    },
+    {
+      "file": "curse-wl-monsoon-hex.krd",
+      "name": "Monsoon Hex"
+    },
+    {
+      "file": "curse-wl-ripple-snare.krd",
+      "name": "Ripple Snare"
+    },
+    {
+      "file": "curse-wl-squall-lock.krd",
+      "name": "Squall Lock"
+    },
+    {
+      "file": "curse-wl-tidecoil-doom.krd",
+      "name": "Tidecoil Doom"
+    },
+    {
+      "file": "curse-wl-tidecoil-drag.krd",
+      "name": "Tidecoil Drag"
+    },
+    {
+      "file": "curse-wl-wet-short.krd",
+      "name": "Wet Short"
+    },
+    {
+      "file": "curse-ws-bog-rust.krd",
+      "name": "Bog Rust"
+    },
+    {
+      "file": "curse-ws-drowned-plot.krd",
+      "name": "Drowned Plot"
+    },
+    {
+      "file": "curse-ws-mire-dread.krd",
+      "name": "Mire Dread"
+    },
+    {
+      "file": "curse-ws-mirell-curse.krd",
+      "name": "Mirell Curse"
+    },
+    {
+      "file": "curse-ws-mirell-rot.krd",
+      "name": "Mirell Rot"
+    },
+    {
+      "file": "curse-ws-mist-choke.krd",
+      "name": "Mist Choke"
+    },
+    {
+      "file": "curse-ws-trench-hex.krd",
+      "name": "Trench Hex"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17191d">
+  <title>Runes of Kalyskia — Card Library</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Runes of Kalyskia card library">
+      <img class="brand-logo" src="{{ url_for('static', filename='images/ROK-logo.png') }}" alt="">
+      <span><strong>RUNES OF KALYSKIA TCG</strong><small>CARD LIBRARY</small></span>
+    </a>
+    <div class="header-count" id="header-count">Loading cards…</div>
+  </header>
+
+  <main class="page-shell">
+    <section id="browser-view" class="browser-view">
+      <div class="page-heading">
+        <div><p class="eyebrow">COLLECTION</p><h1>Card browser</h1><p class="subheading">Explore, search, and inspect your cards.</p></div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap" for="search-input">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" autocomplete="off" placeholder='Search cards… e.g. t:spell c:flame r:"draw a card"'>
+          <kbd> / </kbd>
+        </label>
+        <label class="sort-wrap">Sort by
+          <select id="sort-select">
+            <option value="name">Name</option>
+            <option value="type">Type</option>
+            <option value="color">Color</option>
+          </select>
+          <button id="sort-direction" class="icon-button" type="button" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+        </label>
+      </div>
+      <div class="search-help"><span>SEARCH SYNTAX</span><code>t:spell</code><code>c:flame</code><code>s:1ST</code><code>r:"draw a card"</code><span class="help-note">Combine filters with spaces.</span></div>
+
+      <div class="results-line"><span id="results-count">Loading…</span><button id="clear-search" class="text-button" type="button" hidden>Clear search</button></div>
+      <div id="card-grid" class="card-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><div class="empty-icon">⌕</div><h2>No cards found</h2><p>Try changing your search or removing a filter.</p></div>
+      <div id="error-state" class="empty-state" hidden><h2>Couldn't load the card library</h2><p id="error-message">Check that cards.json is valid and try refreshing.</p></div>
+    </section>
+
+    <section id="detail-view" class="detail-view" hidden>
+      <button id="back-button" class="back-button" type="button"><span>←</span> Back to card browser</button>
+      <div id="card-detail"></div>
+    </section>
+  </main>
+  <footer class="site-footer">RUNES OF KALYSKIA <span>·</span> PERSONAL CARD DATABASE</footer>
+  <script src="{{ url_for('static', filename='js/search.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>
